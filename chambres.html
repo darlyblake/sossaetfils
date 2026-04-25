@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Nos Chambres | Hôtel Sossa & Fils - Réservez à Owendo</title>
+    <meta name="description" content="Chambres Standard, Confort, Familiale et Suite Premium à l'Hôtel Sossa & Fils, Razel Owendo. Climatisées avec WiFi. Réservez au +241 77 20 17 97.">
+    <meta name="keywords" content="chambre hôtel Owendo, chambre climatisée Libreville, suite hôtel Gabon, chambre pas cher Owendo, réserver chambre Libreville">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://hotel-sossa-owendo.netlify.app/chambres.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nos Chambres | Hôtel Sossa & Fils - Réservez à Owendo">
+    <meta property="og:description" content="Chambres Standard, Confort, Familiale et Suite Premium. Climatisées avec WiFi.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛏️</text></svg>">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">HÔTEL SOSSA & FILS</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="chambres.html" class="active">Chambres</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <header class="page-header">
+        <div>
+            <h1>Nos Chambres</h1>
+            <p>Confort et élégance pour votre séjour à Libreville</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- ROOMS INTRO -->
+        <section class="section">
+            <div class="section-title">
+                <h2>Des Espaces Pensés pour Votre Confort</h2>
+                <div class="gold-line"></div>
+                <p>Toutes nos chambres sont climatisées et équipées des commodités modernes pour vous faire sentir comme chez vous</p>
+            </div>
+            
+            <!-- ROOMS GRID -->
+            <div class="cards-container">
+                <!-- ROOM 1: STANDARD -->
+                <div class="card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80')"></div>
+                    <div class="card-content">
+                        <h3>Chambre Standard</h3>
+                        <p>Idéale pour les voyageurs solo ou les couples recherchant un confort optimal à prix accessible. Lit double, salle de bain privative et tous les équipements essentiels.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">❄️ Climatisation</span>
+                            <span class="feature-tag">📺 TV écran plat</span>
+                            <span class="feature-tag">📶 WiFi gratuit</span>
+                            <span class="feature-tag">🚿 Douche</span>
+                            <span class="feature-tag">📞 Téléphone</span>
+                        </div>
+                        <div class="card-price">
+                            <span class="price">35 000</span>
+                            <span class="price-period">FCFA / nuit</span>
+                        </div>
+                        <div style="display: flex; gap: 10px;">
+                            <button onclick="openRoomDetails('standard')" class="btn btn-secondary" style="flex: 1;">Détails</button>
+                            <button onclick="bookRoom('Chambre Standard', '35 000')" class="btn btn-whatsapp" style="flex: 1;">Réserver</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ROOM 2: CONFORT -->
+                <div class="card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&q=80')"></div>
+                    <div class="card-content">
+                        <h3>Chambre Confort</h3>
+                        <p>Espace généreux avec lit queen size, bureau de travail et vue agréable. Parfait pour les séjours prolongés ou les voyageurs d'affaires.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">❄️ Climatisation</span>
+                            <span class="feature-tag">📺 TV écran plat</span>
+                            <span class="feature-tag">📶 WiFi gratuit</span>
+                            <span class="feature-tag">🚿 Douche</span>
+                            <span class="feature-tag">🪑 Bureau</span>
+                            <span class="feature-tag">🌅 Vue</span>
+                        </div>
+                        <div class="card-price">
+                            <span class="price">50 000</span>
+                            <span class="price-period">FCFA / nuit</span>
+                        </div>
+                        <div style="display: flex; gap: 10px;">
+                            <button onclick="openRoomDetails('confort')" class="btn btn-secondary" style="flex: 1;">Détails</button>
+                            <button onclick="bookRoom('Chambre Confort', '50 000')" class="btn btn-whatsapp" style="flex: 1;">Réserver</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ROOM 3: FAMILIALE -->
+                <div class="card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80')"></div>
+                    <div class="card-content">
+                        <h3>Chambre Familiale</h3>
+                        <p>Grande chambre pouvant accueillir jusqu'à 4 personnes. Idéale pour les familles ou les groupes. Deux lits doubles et espace convivial.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">❄️ Climatisation</span>
+                            <span class="feature-tag">📺 TV écran plat</span>
+                            <span class="feature-tag">📶 WiFi gratuit</span>
+                            <span class="feature-tag">🛁 Salle de bain</span>
+                            <span class="feature-tag">👨‍👩‍👧‍👦 4 personnes</span>
+                            <span class="feature-tag">🛏️ 2 lits</span>
+                        </div>
+                        <div class="card-price">
+                            <span class="price">65 000</span>
+                            <span class="price-period">FCFA / nuit</span>
+                        </div>
+                        <div style="display: flex; gap: 10px;">
+                            <button onclick="openRoomDetails('familiale')" class="btn btn-secondary" style="flex: 1;">Détails</button>
+                            <button onclick="bookRoom('Chambre Familiale', '65 000')" class="btn btn-whatsapp" style="flex: 1;">Réserver</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ROOM 4: SUITE PREMIUM -->
+                <div class="card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80')"></div>
+                    <div class="card-content">
+                        <h3>Suite Premium</h3>
+                        <p>L'élégance absolue avec espace salon séparé, minibar et équipements haut de gamme. Pour une expérience unique et mémorable.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">❄️ Climatisation</span>
+                            <span class="feature-tag">📺 2 TV</span>
+                            <span class="feature-tag">📶 WiFi gratuit</span>
+                            <span class="feature-tag">🛁 Baignoire</span>
+                            <span class="feature-tag">🛋️ Salon</span>
+                            <span class="feature-tag">🍸 Minibar</span>
+                        </div>
+                        <div class="card-price">
+                            <span class="price">75 000</span>
+                            <span class="price-period">FCFA / nuit</span>
+                        </div>
+                        <div style="display: flex; gap: 10px;">
+                            <button onclick="openRoomDetails('suite')" class="btn btn-secondary" style="flex: 1;">Détails</button>
+                            <button onclick="bookRoom('Suite Premium', '75 000')" class="btn btn-whatsapp" style="flex: 1;">Réserver</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ROOM 5: TWIN -->
+                <div class="card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1595576508898-0ad5c879a061?w=800&q=80')"></div>
+                    <div class="card-content">
+                        <h3>Chambre Twin</h3>
+                        <p>Deux lits simples parfaits pour collègues ou amis voyageant ensemble. Configuration flexible selon vos besoins.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">❄️ Climatisation</span>
+                            <span class="feature-tag">📺 TV écran plat</span>
+                            <span class="feature-tag">📶 WiFi gratuit</span>
+                            <span class="feature-tag">🚿 Douche</span>
+                            <span class="feature-tag">🛏️ 2 lits simples</span>
+                        </div>
+                        <div class="card-price">
+                            <span class="price">45 000</span>
+                            <span class="price-period">FCFA / nuit</span>
+                        </div>
+                        <div style="display: flex; gap: 10px;">
+                            <button onclick="openRoomDetails('twin')" class="btn btn-secondary" style="flex: 1;">Détails</button>
+                            <button onclick="bookRoom('Chambre Twin', '45 000')" class="btn btn-whatsapp" style="flex: 1;">Réserver</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ROOM 6: LONG SEJOUR -->
+                <div class="card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=800&q=80')"></div>
+                    <div class="card-content">
+                        <h3>Chambre Long Séjour</h3>
+                        <p>Tarifs préférentiels pour les séjours de 7 jours et plus. Équipements complets avec kitchenette disponible.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">❄️ Climatisation</span>
+                            <span class="feature-tag">📺 TV écran plat</span>
+                            <span class="feature-tag">📶 WiFi gratuit</span>
+                            <span class="feature-tag">🍳 Kitchenette</span>
+                            <span class="feature-tag">💰 Tarif réduit</span>
+                        </div>
+                        <div class="card-price">
+                            <span class="price">Sur devis</span>
+                            <span class="price-period">à partir de 25k/jour</span>
+                        </div>
+                        <div style="display: flex; gap: 10px;">
+                            <button onclick="openRoomDetails('longsejour')" class="btn btn-secondary" style="flex: 1;">Détails</button>
+                            <button onclick="bookRoom('Chambre Long Séjour', 'sur devis')" class="btn btn-whatsapp" style="flex: 1;">Devis</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BOOKING INFO -->
+        <section class="section" style="background: white;">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Comment <span>Réserver</span> ?</h2>
+                    <p>Réserver votre séjour à l'Hôtel Sossa & Fils est simple et rapide. Choisissez la méthode qui vous convient le mieux :</p>
+                    
+                    <div style="margin: 30px 0;">
+                        <div style="display: flex; align-items: flex-start; gap: 15px; margin-bottom: 20px;">
+                            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #25d366, #128c7e); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.3rem; flex-shrink: 0;">📱</div>
+                            <div>
+                                <h4 style="margin-bottom: 5px;">WhatsApp (Recommandé)</h4>
+                                <p style="color: var(--gray);">Le plus rapide ! Envoyez-nous un message avec vos dates et type de chambre souhaitée.</p>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: flex-start; gap: 15px; margin-bottom: 20px;">
+                            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, var(--gold-primary), var(--gold-light)); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: black; font-size: 1.3rem; flex-shrink: 0;">📞</div>
+                            <div>
+                                <h4 style="margin-bottom: 5px;">Par Téléphone</h4>
+                                <p style="color: var(--gray);">Appelez-nous au <strong>+241 77 20 17 97</strong> pour vérifier la disponibilité.</p>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: flex-start; gap: 15px;">
+                            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, var(--gold-primary), var(--gold-light)); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: black; font-size: 1.3rem; flex-shrink: 0;">✉️</div>
+                            <div>
+                                <h4 style="margin-bottom: 5px;">Par Email</h4>
+                                <p style="color: var(--gray);">Écrivez-nous à <strong>hotelsossa.razelowendo@gmail.com</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/24177201797?text=Bonjour%20Hôtel%20Sossa%20%26%20Fils%2C%20je%20souhaite%20faire%20une%20r%C3%A9servation.%0A%0AChambre%20souhait%C3%A9e%20%3A%20%0ADates%20%3A%20du%20___%20au%20___%0ANombre%20de%20personnes%20%3A%20" target="_blank" class="btn btn-whatsapp" style="font-size: 1.1rem;">
+                        📱 Réserver maintenant par WhatsApp
+                    </a>
+                </div>
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80" alt="Réserver une chambre à l'Hôtel Sossa & Fils - Contact et réservation 24h/24 à Owendo" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- ROOM DETAILS MODAL -->
+        <div class="room-modal" id="roomModal">
+            <div class="modal-content">
+                <button class="modal-close" onclick="closeRoomModal()">&times;</button>
+                <div class="modal-img" id="modalImage"></div>
+                <div class="modal-body">
+                    <h2 id="modalTitle">Titre</h2>
+                    <p id="modalDescription">Description</p>
+                    <div class="modal-features" id="modalFeatures"></div>
+                    <div class="modal-price" id="modalPrice"></div>
+                    <div style="display: flex; gap: 15px;">
+                        <a href="#" id="modalWhatsapp" target="_blank" class="btn btn-whatsapp" style="flex: 1; justify-content: center;">
+                            📱 Réserver sur WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>HÔTEL SOSSA & FILS</h3>
+                <p>Votre refuge de confort et d'élégance au cœur d'Owendo. Chambres haut standing, restaurant 24h/24 et salle de conférence pour vos événements professionnels.</p>
+                <div class="social-links">
+                    <a href="https://facebook.com/p/Hotel-SOSSA-RAZEL-61573201355454/" target="_blank">📘</a>
+                    <a href="https://wa.me/24177201797" target="_blank">📱</a>
+                </div>
+            </div>
+            <div class="footer-nav">
+                <h4>Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="chambres.html">Nos Chambres</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-services">
+                <h4>Services</h4>
+                <ul class="footer-links">
+                    <li><a href="services.html#restaurant">Restaurant 24h/24</a></li>
+                    <li><a href="services.html#conference">Salle de Conférence</a></li>
+                    <li><a href="chambres.html">Chambres Climatisées</a></li>
+                    <li><a href="services.html#wifi">WiFi Gratuit</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p><span>📍</span> Razel, Owendo, Libreville, Gabon</p>
+                <p><span>📞</span> +241 77 20 17 97</p>
+                <p><span>✉️</span> hotelsossa.razelowendo@gmail.com</p>
+                <p><span>🕐</span> Ouvert 24h/24</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Hôtel Sossa & Fils. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/24177201797?text=Bonjour%20Hôtel%20Sossa%20%26%20Fils%2C%20je%20souhaite%20faire%20une%20r%C3%A9servation." class="whatsapp-float" target="_blank">📱</a>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Room details data
+        const roomData = {
+            standard: {
+                title: 'Chambre Standard',
+                price: '35 000 FCFA / nuit',
+                image: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80',
+                description: 'Notre chambre Standard offre tout le confort nécessaire pour un séjour agréable. Avec une superficie de 18m², elle dispose d\'un lit double, d\'une salle de bain privative avec douche, et de tous les équipements modernes.',
+                features: ['Lit double (140x190cm)', 'Climatisation réversible', 'TV écran plat 32"', 'WiFi haut débit gratuit', 'Salle de bain avec douche', 'Toiletries fournis', 'Armoire penderie', 'Miroir grossissant', 'Téléphone interne']
+            },
+            confort: {
+                title: 'Chambre Confort',
+                price: '50 000 FCFA / nuit',
+                image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&q=80',
+                description: 'La chambre Confort offre un espace généreux de 25m² avec lit queen size (160x200cm). Idéale pour les séjours prolongés, elle comprend un bureau de travail et une vue agréable sur le quartier.',
+                features: ['Lit queen size (160x200cm)', 'Climatisation réversible', 'TV écran plat 40"', 'WiFi haut débit gratuit', 'Bureau de travail', 'Fauteuil confort', 'Salle de bain avec douche', 'Sèche-cheveux', 'Coffre-fort', 'Minibar (sur demande)']
+            },
+            familiale: {
+                title: 'Chambre Familiale',
+                price: '65 000 FCFA / nuit',
+                image: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80',
+                description: 'Notre chambre Familiale de 35m² peut accueillir jusqu\'à 4 personnes avec ses deux lits doubles. Parfaite pour les familles ou les groupes d\'amis souhaitant partager un hébergement confortable.',
+                features: ['2 lits doubles (140x190cm)', 'Espace salon intégré', 'Climatisation puissante', 'TV écran plat 43"', 'WiFi haut débit gratuit', 'Grande salle de bain', 'Douche + baignoire', 'Kitchenette (option)', 'Bureau', 'Belle vue']
+            },
+            suite: {
+                title: 'Suite Premium',
+                price: '75 000 FCFA / nuit',
+                image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80',
+                description: 'Notre Suite Premium de 45m² représente l\'excellence de l\'hôtellerie Sossa. Avec salon séparé, chambre king size et équipements haut de gamme, elle offre une expérience unique pour les clients les plus exigeants.',
+                features: ['Lit king size (180x200cm)', 'Salon séparé avec canapé', '2 TV écran plat', 'Climatisation premium', 'Minibar bien garni', 'WiFi ultra-rapide', 'Salle de bain luxe', 'Baignoire jacuzzi', 'Peignoirs chaussons', 'Room service 24h', 'Accès prioritaire']
+            },
+            twin: {
+                title: 'Chambre Twin',
+                price: '45 000 FCFA / nuit',
+                image: 'https://images.unsplash.com/photo-1595576508898-0ad5c879a061?w=800&q=80',
+                description: 'La chambre Twin propose deux lits simples confortables (90x190cm chacun) dans un espace de 22m². Configuration idéale pour collègues en déplacement ou amis voyageant ensemble.',
+                features: ['2 lits simples (90x190cm)', 'Configuration modulable', 'Climatisation réversible', 'TV écran plat 32"', 'WiFi haut débit gratuit', 'Bureau de travail', 'Salle de bain avec douche', 'Miroir pleine largeur', 'Armoire double', 'Vue sur jardin']
+            },
+            longsejour: {
+                title: 'Chambre Long Séjour',
+                price: 'Sur devis (à partir de 25 000 FCFA/jour)',
+                image: 'https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=800&q=80',
+                description: 'Conçue pour les séjours professionnels prolongés, cette chambre de 30m² inclut kitchenette équipée et bénéficie de tarifs dégressifs à partir de 7 nuits. La solution économique pour vos missions longue durée.',
+                features: ['Lit queen size ou double', 'Kitchenette équipée', 'Réfrigérateur', 'Micro-ondes', 'Vaisselle complète', 'Climatisation', 'TV écran plat', 'WiFi inclus', 'Ménage hebdomadaire', 'Tarifs négociables', 'Facturation entreprise']
+            }
+        };
+
+        function openRoomDetails(roomType) {
+            const room = roomData[roomType];
+            if (!room) return;
+
+            document.getElementById('modalTitle').textContent = room.title;
+            document.getElementById('modalPrice').textContent = room.price;
+            document.getElementById('modalImage').style.backgroundImage = `url('${room.image}')`;
+            document.getElementById('modalDescription').textContent = room.description;
+            
+            const featuresContainer = document.getElementById('modalFeatures');
+            featuresContainer.innerHTML = room.features.map(f => `
+                <div class="modal-feature">
+                    <i>✓</i>
+                    <span>${f}</span>
+                </div>
+            `).join('');
+
+            const priceValue = room.price.split(' ')[0] + ' ' + room.price.split(' ')[1];
+            document.getElementById('modalWhatsapp').href = 
+                `https://wa.me/24177201797?text=Bonjour%20Hôtel%20Sossa%20%26%20Fils%2C%20je%20souhaite%20r%C3%A9server%20une%20${encodeURIComponent(room.title)}%20pour%20`;
+
+            document.getElementById('roomModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeRoomModal() {
+            document.getElementById('roomModal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    </script>
+</body>
+</html>

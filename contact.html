@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Contact & Réservation | Hôtel Sossa & Fils - Owendo</title>
+    <meta name="description" content="Contactez l'Hôtel Sossa & Fils à Razel, Owendo. Réservez par WhatsApp +241 77 20 17 97, téléphone ou email. Disponible 24h/24.">
+    <meta name="keywords" content="contact hôtel Owendo, réserver chambre Libreville, téléphone hôtel Gabon, WhatsApp réservation, adresse hôtel Razel">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://hotel-sossa-owendo.netlify.app/contact.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact & Réservation | Hôtel Sossa & Fils - Owendo">
+    <meta property="og:description" content="Contactez-nous par WhatsApp, téléphone ou email. Réservation rapide 24h/24.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📞</text></svg>">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">HÔTEL SOSSA & FILS</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="chambres.html">Chambres</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <header class="page-header contact">
+        <div>
+            <h1>Contactez-nous</h1>
+            <p>Nous sommes à votre disposition 24h/24 pour répondre à vos besoins</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- CONTACT INFO CARDS -->
+        <section class="section">
+            <div class="section-title">
+                <h2>Nos Coordonnées</h2>
+                <div class="gold-line"></div>
+                <p>Plusieurs façons de nous joindre, choisissez celle qui vous convient le mieux</p>
+            </div>
+            
+            <div class="features-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+                <!-- WhatsApp -->
+                <a href="https://wa.me/24177201797" target="_blank" class="feature-card" style="text-decoration: none; color: inherit;">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, #25d366, #128c7e);">📱</div>
+                    <h3>WhatsApp</h3>
+                    <p style="color: var(--gray);">Le plus rapide pour les réservations</p>
+                    <p style="font-weight: 600; color: #25d366; margin-top: 10px;">+241 77 20 17 97</p>
+                </a>
+                
+                <!-- Phone -->
+                <a href="tel:+24177201797" class="feature-card" style="text-decoration: none; color: inherit;">
+                    <div class="feature-icon">📞</div>
+                    <h3>Téléphone</h3>
+                    <p style="color: var(--gray);">Disponible 24h/24</p>
+                    <p style="font-weight: 600; color: var(--gold-dark); margin-top: 10px;">+241 77 20 17 97</p>
+                </a>
+                
+                <!-- Email -->
+                <a href="mailto:hotelsossa.razelowendo@gmail.com" class="feature-card" style="text-decoration: none; color: inherit;">
+                    <div class="feature-icon">✉️</div>
+                    <h3>Email</h3>
+                    <p style="color: var(--gray);">Pour les demandes détaillées</p>
+                    <p style="font-weight: 600; color: var(--gold-dark); margin-top: 10px; font-size: 0.9rem;">hotelsossa.razelowendo@gmail.com</p>
+                </a>
+                
+                <!-- Address -->
+                <div class="feature-card">
+                    <div class="feature-icon">📍</div>
+                    <h3>Adresse</h3>
+                    <p style="color: var(--gray);">Razel, Owendo, Libreville</p>
+                    <p style="font-weight: 600; color: var(--gold-dark); margin-top: 10px;">Gabon</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT FORM & MAP -->
+        <section class="section" style="background: white;">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div>
+                    <h2 style="font-size: 2rem; margin-bottom: 30px; color: var(--black);">Envoyez-nous un <span style="color: var(--gold-primary);">message</span></h2>
+                    
+                    <form class="booking-form" onsubmit="sendContactForm(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nom complet *</label>
+                                <input type="text" id="name" name="name" required placeholder="Votre nom">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Téléphone *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+241 XX XX XX XX">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="votre@email.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <select id="subject" name="subject" style="cursor: pointer;">
+                                <option value="reservation">Réservation de chambre</option>
+                                <option value="conference">Réservation salle de conférence</option>
+                                <option value="restaurant">Réservation restaurant</option>
+                                <option value="renseignement">Demande de renseignement</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Décrivez votre demande..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                            📩 Envoyer le message
+                        </button>
+                        
+                        <p style="text-align: center; margin-top: 20px; color: var(--gray); font-size: 0.9rem;">
+                            ⚡ Pour une réponse plus rapide, utilisez <a href="https://wa.me/24177201797" target="_blank" style="color: #25d366; font-weight: 600;">WhatsApp</a>
+                        </p>
+                    </form>
+                </div>
+                
+                <!-- Contact Info & Map -->
+                <div>
+                    <div class="contact-info-card">
+                        <h3 style="margin-bottom: 25px; color: var(--black);">Informations pratiques</h3>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Adresse</h4>
+                                <p>Razel, Owendo, Libreville<br>Estuaire, Gabon</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4>Téléphone principal</h4>
+                                <a href="tel:+24177201797">+241 77 20 17 97</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-icon">✉️</div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:hotelsossa.razelowendo@gmail.com">hotelsossa.razelowendo@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-icon">🕐</div>
+                            <div>
+                                <h4>Horaires</h4>
+                                <p>Ouvert 24h/24, 7j/7<br>Restaurant & Réception</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div style="background: var(--gray-light); padding: 25px; border-radius: 18px;">
+                        <h4 style="margin-bottom: 20px; color: var(--black);">📱 Suivez-nous</h4>
+                        <div style="display: flex; gap: 15px;">
+                            <a href="https://facebook.com/p/Hotel-SOSSA-RAZEL-61573201355454/" target="_blank" style="display: flex; align-items: center; gap: 10px; padding: 12px 20px; background: white; border-radius: 12px; text-decoration: none; color: #1877f2; font-weight: 600; transition: all 0.3s ease; box-shadow: 0 2px 8px rgba(0,0,0,0.08);" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='';this.style.boxShadow='0 2px 8px rgba(0,0,0,0.08)'">
+                                <svg width="24" height="24" fill="#1877f2" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                                Facebook
+                            </a>
+                            <a href="https://wa.me/24177201797" target="_blank" style="display: flex; align-items: center; gap: 10px; padding: 12px 20px; background: white; border-radius: 12px; text-decoration: none; color: #25d366; font-weight: 600; transition: all 0.3s ease; box-shadow: 0 2px 8px rgba(0,0,0,0.08);" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='';this.style.boxShadow='0 2px 8px rgba(0,0,0,0.08)'">
+                                <svg width="24" height="24" fill="#25d366" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAP SECTION -->
+        <section class="section">
+            <div class="section-title">
+                <h2>Notre Localisation</h2>
+                <div class="gold-line"></div>
+                <p>Situé à Razel, Owendo, proche du port et des zones d'activités</p>
+            </div>
+            
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15948.123456789!2d9.4812095!3d0.3331459!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x8f91b7e2d3c4a5f6!2s8FMJ%2B7JM%20Libreville!5e0!3m2!1sfr!2sga!4v1745574567890"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="https://maps.google.com/?q=8FMJ%2B7JM%20Libreville%2C%20Gabon" target="_blank" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 10px;">
+                    📍 Voir sur Google Maps
+                </a>
+            </div>
+
+            <div style="max-width: 800px; margin: 40px auto 0; text-align: center; padding: 30px; background: var(--gray-light); border-radius: 18px;">
+                <h3 style="margin-bottom: 15px; color: var(--black);">🚗 Comment venir ?</h3>
+                <p style="color: var(--gray);">
+                    Depuis Libreville centre : Prenez la route vers Owendo/Port-Gentil. Après le rond-point d'Owendo, continuez sur 2km direction Razel.
+                    L'hôtel se trouve sur votre droite, à côté de la zone industrielle.
+                </p>
+                <p style="color: var(--gray); margin-top: 15px;">
+                    <strong>Repère :</strong> Entrée de l'hôtel Sossa à Razel (après CEMS Gabon), zone portuaire d'Owendo
+                </p>
+            </div>
+        </section>
+
+        <!-- QUICK BOOKING CTA -->
+        <section class="section" style="background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%); text-align: center;">
+            <div style="max-width: 800px; margin: 0 auto;">
+                <h2 style="color: var(--gold-primary); font-size: 2.5rem; margin-bottom: 20px;">Réservez maintenant</h2>
+                <p style="color: #ccc; font-size: 1.2rem; margin-bottom: 40px;">Ne perdez pas de temps, contactez-nous directement pour vérifier les disponibilités</p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; max-width: 800px; margin: 0 auto;">
+                    <a href="https://wa.me/24177201797?text=Bonjour%20Hôtel%20Sossa%20%26%20Fils%2C%20je%20souhaite%20r%C3%A9server%20une%20chambre.%0A%0ADates%20%3A%20du%20___%20au%20___%0AType%20de%20chambre%20%3A%20%0ANombre%20de%20personnes%20%3A%20" target="_blank" class="btn btn-whatsapp" style="justify-content: center;">
+                        🛏️ Réserver une chambre
+                    </a>
+                    <a href="https://wa.me/24177201797?text=Bonjour%20Hôtel%20Sossa%20%26%20Fils%2C%20je%20souhaite%20r%C3%A9server%20la%20salle%20de%20conf%C3%A9rence.%0A%0ADate%20%3A%20%0ANombre%20de%20participants%20%3A%20%0ADur%C3%A9e%20%3A%20" target="_blank" class="btn btn-whatsapp" style="justify-content: center;">
+                        🤝 Réserver la salle
+                    </a>
+                    <a href="https://wa.me/24177201797?text=Bonjour%20Hôtel%20Sossa%20%26%20Fils%2C%20je%20souhaite%20r%C3%A9server%20une%20table%20au%20restaurant.%0A%0ADate%20et%20heure%20%3A%20%0ANombre%20de%20personnes%20%3A%20" target="_blank" class="btn btn-whatsapp" style="justify-content: center;">
+                        🍽️ Réserver restaurant
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>HÔTEL SOSSA & FILS</h3>
+                <p>Votre refuge de confort et d'élégance au cœur d'Owendo. Chambres haut standing, restaurant 24h/24 et salle de conférence pour vos événements professionnels.</p>
+                <div class="social-links">
+                    <a href="https://facebook.com/p/Hotel-SOSSA-RAZEL-61573201355454/" target="_blank">📘</a>
+                    <a href="https://wa.me/24177201797" target="_blank">📱</a>
+                </div>
+            </div>
+            <div class="footer-nav">
+                <h4>Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="chambres.html">Nos Chambres</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-services">
+                <h4>Services</h4>
+                <ul class="footer-links">
+                    <li><a href="services.html#restaurant">Restaurant 24h/24</a></li>
+                    <li><a href="services.html#conference">Salle de Conférence</a></li>
+                    <li><a href="chambres.html">Chambres Climatisées</a></li>
+                    <li><a href="services.html#wifi">WiFi Gratuit</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p><span>📍</span> Razel, Owendo, Libreville, Gabon</p>
+                <p><span>📞</span> +241 77 20 17 97</p>
+                <p><span>✉️</span> hotelsossa.razelowendo@gmail.com</p>
+                <p><span>🕐</span> Ouvert 24h/24</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Hôtel Sossa & Fils. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/24177201797?text=Bonjour%20Hôtel%20Sossa%20%26%20Fils%2C%20je%20souhaite%20plus%20d'informations." class="whatsapp-float" target="_blank">📱</a>
+
+    <script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

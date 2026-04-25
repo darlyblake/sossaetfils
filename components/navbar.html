@@ -1,0 +1,29 @@
+<!-- NAVBAR COMPONENT - À inclure dans chaque page -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo">HÔTEL SOSSA & FILS</a>
+        
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="nav-link" data-page="index">Accueil</a></li>
+            <li><a href="chambres.html" class="nav-link" data-page="chambres">Chambres</a></li>
+            <li><a href="services.html" class="nav-link" data-page="services">Services</a></li>
+            <li><a href="contact.html" class="nav-link" data-page="contact">Contact</a></li>
+        </ul>
+        
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+            <span class="hamburger"></span>
+        </button>
+    </div>
+</nav>
+
+<script>
+    // Définir la page active
+    document.addEventListener('DOMContentLoaded', function() {
+        const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+        document.querySelectorAll('.nav-link').forEach(link => {
+            if (link.getAttribute('href') === currentPage) {
+                link.classList.add('active');
+            }
+        });
+    });
+</script>
